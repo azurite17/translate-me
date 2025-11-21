@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9DC8376C2ECCED2800424AB1 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9DC8376B2ECCED2800424AB1 /* FirebaseCore */; };
+		9DC8376E2ECCED2800424AB1 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 9DC8376D2ECCED2800424AB1 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9DC837442ECCE95200424AB1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9DC8376C2ECCED2800424AB1 /* FirebaseCore in Frameworks */,
+				9DC8376E2ECCED2800424AB1 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = TranslateMe;
 			packageProductDependencies = (
+				9DC8376B2ECCED2800424AB1 /* FirebaseCore */,
+				9DC8376D2ECCED2800424AB1 /* FirebaseFirestore */,
 			);
 			productName = TranslateMe;
 			productReference = 9DC837362ECCE95100424AB1 /* TranslateMe.app */;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = 9DC8372D2ECCE95100424AB1;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9DC8376A2ECCED2800424AB1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9DC837372ECCE95100424AB1 /* Products */;
 			projectDirPath = "";
@@ -558,6 +570,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9DC8376A2ECCED2800424AB1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9DC8376B2ECCED2800424AB1 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9DC8376A2ECCED2800424AB1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		9DC8376D2ECCED2800424AB1 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9DC8376A2ECCED2800424AB1 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9DC8372E2ECCE95100424AB1 /* Project object */;
 }
