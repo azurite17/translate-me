@@ -2,7 +2,7 @@
 
 Submitted by: **Madison Peterkin**
 
-**TranslateMe** is an app that is an app that translates user-entered text across 20 languages using the MyMemory API and stores every result in Firebase Firestore for quick reference later. 
+**TranslateMe** is an app that translates user-entered text across 20 languages using the MyMemory API and stores every result in Firebase Firestore for quick reference later. 
 It keeps a blue-themed, friendly interface where you can swap languages, translate sentences, and manage your history. 
 
 Time spent: **9** hours spent in total
